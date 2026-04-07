@@ -1,0 +1,33 @@
+{% extends 'notes/base.html' %}
+
+{% block title %}Home | My Notes App{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center">
+    <h1 class="display-4 mb-4">Welcome to My Notes App</h1>
+    <p class="lead">A simple Django application to manage your notes</p>
+    <hr class="my-4">
+    <div class="row mt-5 justify-content-center">
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <i class="fas fa-plus-circle fa-4x mb-3 text-success"></i>
+                    <h3 class="card-title">Create</h3>
+                    <p class="card-text">Create new notes with titles and content</p>
+                    <a href="{% url 'note_new' %}" class="btn btn-success">New Note</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <i class="fas fa-list-ul fa-4x mb-3 text-primary"></i>
+                    <h3 class="card-title">View</h3>
+                    <p class="card-text">View all your saved notes in one place</p>
+                    <a href="{% url 'note_list' %}" class="btn btn-primary">View Notes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
